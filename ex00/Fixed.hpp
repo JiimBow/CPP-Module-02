@@ -6,7 +6,7 @@
 /*   By: jimbow <jimbow@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/27 09:59:28 by jimbow            #+#    #+#             */
-/*   Updated: 2026/04/27 10:40:53 by jimbow           ###   ########.fr       */
+/*   Updated: 2026/04/27 10:45:23 by jimbow           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,8 @@
 class Fixed
 {
 private:
-	int	_value;
-	static const int	frac = 8;
+	int					_value;
+	static const int	_frac = 8;
 public:
 	Fixed();
 	Fixed(const Fixed& copy);
